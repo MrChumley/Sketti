@@ -24,20 +24,20 @@ INCLUDES:
   thick (~110 kPa) down in the valleys, thinning sharply above 2-4 km
 - Hazy cherry-red atmosphere colours
 - Big, smooth, domed noodle mountains (heightmap 0 to 6,800 m) with only gentle 120 m noise
-- Huge rings on a single Kronkus-style ring node: inner ring from 1.50 to 3.65 Sketti radii
-  (330-803 km; yellow inside through orange to red-orange), a wide clean gap from 3.65 to
-  4.55 radii (803-1,001 km), and an outer cherry-red ring from 4.55 to 5.60 radii
-  (1,001-1,232 km)
+- Huge rings on a single Kronkus-style ring node: inner ring from 1.50 to 3.30 Sketti radii
+  (330-726 km; yellow inside through orange to red-orange), a huge clean gap from 3.30 to
+  8.00 radii (726-1,760 km), and an outer cherry-red ring from 8.00 to 9.50 radii
+  (1,760-2,090 km)
 - Biomes: Down In It, Up Above It
 - Expanded science definitions (`SkettiSci.cfg`)
 
 ## Isicium
 Isicium, the meatball moon, is Kruel from Asclepius with a dirt brownish-red colour map.
 It keeps Kruel's biome map, heightmap, normal map, craters and tidal lock.
-It orbits in the middle of the wide ring gap at 902 km (4.10 Sketti radii), safely outside
-Sketti's fluid Roche limit of about 701 km (3.19 radii), on a nearly circular orbit
-(eccentricity 0.01, lowered from Kruel's 0.332 so it stays in the gap; periapsis ~893 km,
-apoapsis ~911 km).
+It keeps Kruel's eccentric, inclined orbit (eccentricity 0.331998, inclination 4.485 degrees)
+inside the huge ring gap, at a semi-major axis of 1,228 km (5.58 Sketti radii). Its periapsis
+of ~820 km (3.73 radii) stays safely outside Sketti's fluid Roche limit of about 701 km
+(3.19 radii), and its apoapsis of ~1,636 km (7.43 radii) stays inside the outer ring.
 - Biomes: Trident Mark, Herb Fields, Seared Ridges, Simmer Basins
 - Science definitions (`IsiciumSci.cfg`)
 
