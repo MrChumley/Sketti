@@ -1,0 +1,5 @@
+# Kopernicus regenerates these on first load
+GameData/Sketti/Cache/*.bin
+
+# release archives
+*.zip
