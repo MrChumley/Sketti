@@ -1,5 +1,5 @@
 # Sketti - a Kopernicus planet, with its moon Isicium
-Sketti planet and its moon Isicium (v0.1.0-alpha) for Kerbal Space Program 1.12.x
+Sketti planet and its moon Isicium (v0.2.0-alpha) for Kerbal Space Program 1.12.x
 REQUIRES Kopernicus and ModuleManager!
 
 By MrChumley.
@@ -37,7 +37,9 @@ It keeps Kruel's biome map, heightmap, normal map, craters and tidal lock.
 It keeps Kruel's eccentric, inclined orbit (eccentricity 0.331998, inclination 4.485 degrees)
 inside the huge ring gap, at a semi-major axis of 1,228 km (5.58 Sketti radii). Its periapsis
 of ~820 km (3.73 radii) stays safely outside Sketti's fluid Roche limit of about 701 km
-(3.19 radii), and its apoapsis of ~1,636 km (7.43 radii) stays inside the outer ring.
+(3.19 radii), and its apoapsis of ~1,636 km (7.43 radii) stays inside the outer ring. Its ascending
+node is rotated to 180 degrees, so the orbit is tilted about 8.5 degrees against Sketti's
+4 degree rings and Isicium swings above and below the ring plane.
 - Biomes: Trident Mark, Herb Fields, Seared Ridges, Simmer Basins
 - Science definitions (`IsiciumSci.cfg`)
 
